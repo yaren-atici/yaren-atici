@@ -12,5 +12,5 @@
 </p>
 
 <p align="center">
-  <sub>status: open to data internships in tricity · <code>SELECT * FROM jobs WHERE city IN ('Gdańsk', 'Gdynia', 'Sopot')</code></sub>
+  <sub>status: open to data internships in tricity and warsaw · <code>SELECT * FROM jobs WHERE city IN ('Gdańsk', 'Gdynia', 'Sopot', 'Warsaw')</code></sub>
 </p>
